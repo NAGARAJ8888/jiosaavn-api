@@ -12,7 +12,8 @@
 <ul>
   <li>This project is <b>not affiliated with JioSaavn</b></li>
   <li>All content belongs to their respective owners</li>
-  <li>This is for <b>educational / personal use</b></li>
+  <li>This is for <b>educational 
+  / personal use</b></li>
 </ul>
 
 <hr>
